@@ -51,6 +51,12 @@ pub fn from(theme: kosm.Theme) App {
     };
 }
 
+/// What `kosm doctor` checks: fastfetch installed, as the `fastfetch` command.
+pub fn checkup(self: App) kosm.Checkup {
+    _ = self;
+    return .{ .program = .{ .command = "fastfetch" } };
+}
+
 /// Writes the whole config.
 pub fn apply(self: App, output: *kosm.Output) !void {
     const allocator = output.allocator;

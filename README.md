@@ -24,6 +24,8 @@ fastfetch.modules = &.{
 };
 ```
 
+`kosm doctor` checks that fastfetch is installed, as the `fastfetch` command.
+
 ## Fields
 
 | Field | Default |
